@@ -1,0 +1,130 @@
+{
+  "browser": "Edg/159.0.4402.78",
+  "node": "v26.15.0",
+  "os": "win32",
+  "transport": "real isolated headless browser CDP",
+  "passed": 15,
+  "total": 15,
+  "checks": [
+    {
+      "name": "initial catalog, 12 courses, 0/48 and desktop evidence",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "bilingual search, combined category filter, empty state and reset",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "bookmarks and saved mode filter",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "high quiz score alone cannot unlock certificate",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "mark once and resume first unfinished lesson",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "complete lessons unlock and summary reflects 4/48 and 1 certificate",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "English switch and persistence across reload",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "cancel reset retains data; confirm clears and retains language",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "4/4 with 3/5 remains locked",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "retry 4/5 unlocks, retry 0/5 preserves best",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "responsive layout and workspace at 1440px",
+      "pass": true,
+      "actual": {
+        "catalog": {
+          "width": 1440,
+          "scroll": 1425,
+          "cols": 3
+        },
+        "workspace": {
+          "width": 1440,
+          "scroll": 1425
+        }
+      }
+    },
+    {
+      "name": "responsive layout and workspace at 390px",
+      "pass": true,
+      "actual": {
+        "catalog": {
+          "width": 390,
+          "scroll": 375,
+          "cols": 1
+        },
+        "workspace": {
+          "width": 390,
+          "scroll": 375
+        }
+      }
+    },
+    {
+      "name": "responsive layout and workspace at 320px",
+      "pass": true,
+      "actual": {
+        "catalog": {
+          "width": 320,
+          "scroll": 305,
+          "cols": 1
+        },
+        "workspace": {
+          "width": 320,
+          "scroll": 305
+        }
+      }
+    },
+    {
+      "name": "Keyboard actual Tab and Space activate focused bookmark",
+      "pass": true,
+      "actual": true
+    },
+    {
+      "name": "reduced motion and zero browser exceptions / external network",
+      "pass": true,
+      "actual": {
+        "exceptions": [],
+        "requests": [
+          "http://127.0.0.1:<ephemeral>/03-reference/",
+          "http://127.0.0.1:<ephemeral>/03-reference/styles.css",
+          "http://127.0.0.1:<ephemeral>/03-reference/data.js",
+          "http://127.0.0.1:<ephemeral>/03-reference/core.js",
+          "http://127.0.0.1:<ephemeral>/03-reference/app.js",
+          "http://127.0.0.1:<ephemeral>/favicon.ico",
+          "http://127.0.0.1:<ephemeral>/03-reference/",
+          "http://127.0.0.1:<ephemeral>/03-reference/styles.css",
+          "http://127.0.0.1:<ephemeral>/03-reference/data.js",
+          "http://127.0.0.1:<ephemeral>/03-reference/core.js",
+          "http://127.0.0.1:<ephemeral>/03-reference/app.js"
+        ]
+      }
+    }
+  ]
+}

@@ -22,7 +22,11 @@
           "zh": "使用明度、大小和字重突出最重要的操作，避免所有元素喊得一样响。",
           "en": "Use luminance, scale and weight to emphasize the primary action; not everything should shout."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "在报名页把报名按钮与次要链接分别设成两种字重和尺寸，说明视觉顺序。",
+          "en": "On an enrollment page, give the signup button and secondary links different weights and sizes; describe the reading order."
+        }
       },
       {
         "id": "layout-2",
@@ -34,7 +38,11 @@
           "zh": "把相关内容对齐到共同基线，让读者不必寻找阅读起点。",
           "en": "Align related content to a shared baseline so readers can predict where to look."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "对齐三张课程卡片的标题和操作按钮，检查每张卡片的起始位置。",
+          "en": "Align titles and actions on three course cards; check their starting edges."
+        }
       },
       {
         "id": "layout-3",
@@ -46,7 +54,11 @@
           "zh": "把有关内容放在一起，将不相关的内容用更大的间距分开。",
           "en": "Group related content and separate unrelated groups with larger gaps."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "把课程名称、难度和时长归为一组，将报名操作分开。",
+          "en": "Group the course title, difficulty and duration; separate the enrollment action."
+        }
       },
       {
         "id": "layout-4",
@@ -58,7 +70,11 @@
           "zh": "留出空间帮助阅读和分组，空白不是需要填满的缺陷。",
           "en": "Use open space to support grouping and reading; empty space is not a defect."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "比较间距8、16、32像素的三个版本，选择最易区分分组的版本。",
+          "en": "Compare 8, 16 and 32px spacing variants and choose the one that makes groups clearest."
+        }
       }
     ],
     "quiz": [
@@ -267,7 +283,11 @@
           "zh": "按角色定义颜色，例如成功、警告和主操作，便于一致复用。",
           "en": "Name colors by role such as success, warning and primary action for consistent reuse."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "为保存、警告、错误定义三个语义角色，列出每个角色的用途。",
+          "en": "Define semantic roles for save, warning and error; state their purpose."
+        }
       },
       {
         "id": "color-2",
@@ -279,7 +299,11 @@
           "zh": "普通文字和背景的对比度至少应为4.5:1，不能只凭主观感受。",
           "en": "Aim for at least 4.5:1 text-to-background contrast for ordinary text; measure it."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "测量灰色正文和白色背景的对比度，低于4.5:1时调深正文。",
+          "en": "Measure gray text on white; darken it if contrast is below 4.5:1."
+        }
       },
       {
         "id": "color-3",
@@ -291,7 +315,11 @@
           "zh": "错误状态还应有文字或图标，不应仅以红色传递含义。",
           "en": "Accompany error colors with text or icons instead of relying on hue alone."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "给错误边框同时添加文字提示，模拟灰度显示检查信息仍清晰。",
+          "en": "Add text to an error border; check that its meaning survives a grayscale view."
+        }
       },
       {
         "id": "color-4",
@@ -303,7 +331,11 @@
           "zh": "将重复使用的颜色抽象为可复用变量，降低主题调整成本。",
           "en": "Abstract recurring hues into reusable variables to simplify theme adjustments."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "把三个重复颜色命名为令牌，替换组件中的直接色值。",
+          "en": "Name three recurring colors as tokens and replace hard-coded values."
+        }
       }
     ],
     "quiz": [
@@ -512,7 +544,11 @@
           "zh": "用少量固定级别区别标题、正文和辅助信息。",
           "en": "Use a small consistent hierarchy for headings, body text and secondary information."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "给同一段文案设置标题、正文和注释三档字号。",
+          "en": "Set three type sizes for a heading, body and note."
+        }
       },
       {
         "id": "type-2",
@@ -524,7 +560,11 @@
           "zh": "增大正文行间距离可以减少拥挤，但过大间距会破坏段落联系。",
           "en": "Sufficient line spacing reduces crowding; excessive spacing breaks paragraph cohesion."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "以1.2、1.5、1.9倍行高排同一文本，对比阅读节奏。",
+          "en": "Compare 1.2, 1.5 and 1.9 line heights on the same text."
+        }
       },
       {
         "id": "type-3",
@@ -536,7 +576,11 @@
           "zh": "限制每行长度，让眼睛更容易从行尾回到下一行开头。",
           "en": "Limit line length to make the return sweep from one line to the next easier."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "将段落宽度从90字收窄到约60字，观察换行和阅读视线。",
+          "en": "Narrow a paragraph from around 90 to 60 characters per line and compare reading flow."
+        }
       },
       {
         "id": "type-4",
@@ -548,7 +592,11 @@
           "zh": "用有限的字重表示强调，不要给每一个词都加粗。",
           "en": "Use a limited set of weights for emphasis instead of bolding every word."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "只加粗一个关键词并移除其余粗体，观察扫读效果。",
+          "en": "Bold only one keyword and remove the rest; compare scanability."
+        }
       }
     ],
     "quiz": [
@@ -757,7 +805,11 @@
           "zh": "操作后及时确认结果，例如保存成功或失败提示。",
           "en": "Confirm an action promptly, with success or failure feedback."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "为保存按钮分别写出成功、失败和等待反馈。",
+          "en": "Write success, error and waiting feedback for a save action."
+        }
       },
       {
         "id": "ux-2",
@@ -769,7 +821,11 @@
           "zh": "提供可以修正的提示，保留已填写的数据。",
           "en": "Offer a corrective hint and preserve previously entered data."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "设计空邮箱输入的提示，验证错误时保留用户输入。",
+          "en": "Write a hint for an empty email field and preserve the entered data."
+        }
       },
       {
         "id": "ux-3",
@@ -781,7 +837,11 @@
           "zh": "为交互元素提供可见焦点指示和合理的顺序。",
           "en": "Provide visible focus indicators and a logical tab sequence."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "用Tab遍历三项操作，确保焦点顺序与视觉顺序一致。",
+          "en": "Tab through three actions and verify the focus order follows the visual order."
+        }
       },
       {
         "id": "ux-4",
@@ -793,7 +853,11 @@
           "zh": "解释为什么没有内容并提供清除过滤或创建内容的下一步。",
           "en": "Explain why no content is visible and offer a next action."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "为无搜索结果设计一条说明及清除筛选按钮。",
+          "en": "Design an explanation and clear-filter action for zero results."
+        }
       }
     ],
     "quiz": [
@@ -1002,7 +1066,11 @@
           "zh": "比较之前确认单位、时间段和口径一致。",
           "en": "Check units, time periods and definitions before comparing."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "比较周销售额与月销售额前，先换算为同一周期并注明单位。",
+          "en": "Convert weekly and monthly sales to the same interval before comparison."
+        }
       },
       {
         "id": "data-2",
@@ -1014,7 +1082,11 @@
           "zh": "缺失不等于零；在汇总前记录处理规则。",
           "en": "Missing is not zero; document your handling rule before aggregation."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "对数据2、空值、8分别计算排除缺失与当作零的平均数。",
+          "en": "For 2, missing, and 8, calculate the average excluding missing and treating it as zero."
+        }
       },
       {
         "id": "data-3",
@@ -1026,7 +1098,11 @@
           "zh": "排序后的中间值对极端值比平均数更稳健。",
           "en": "The middle value of a sorted sample is less sensitive to outliers than the mean."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "用1、2、3、4、100计算中位数与平均数，解释差异。",
+          "en": "Compute the median and mean of 1, 2, 3, 4, 100 and explain the difference."
+        }
       },
       {
         "id": "data-4",
@@ -1038,7 +1114,11 @@
           "zh": "百分比必须明确分母，避免以不同人群的比例直接比较。",
           "en": "State the denominator of percentages; do not silently compare different populations."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "把12/20和25/50化为比例，同时注明样本数。",
+          "en": "Convert 12/20 and 25/50 to percentages and report the sample sizes."
+        }
       }
     ],
     "quiz": [
@@ -1247,7 +1327,11 @@
           "zh": "使用共同比较基线表达类别大小。",
           "en": "Use a common baseline to compare categorical magnitudes."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "给三个类别的销售量10、20、35绘制同一基线的条形图。",
+          "en": "Draw common-baseline bars for category sales of 10, 20 and 35."
+        }
       },
       {
         "id": "charts-2",
@@ -1259,7 +1343,11 @@
           "zh": "有序时间数据适合用折线表达趋势，不随意连接类别。",
           "en": "Use lines for ordered time trends, not arbitrary categories."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "将四周访客数20、23、18、30按时间绘制折线。",
+          "en": "Plot weekly visitor counts 20, 23, 18, 30 as a time series."
+        }
       },
       {
         "id": "charts-3",
@@ -1271,7 +1359,11 @@
           "zh": "表示长度的条形图应从零开始，以免夸大差异。",
           "en": "Length-encoded bars should start at zero to avoid exaggerating differences."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "比较基线0与基线90的100和110条形图，指出误导风险。",
+          "en": "Compare bars for 100 and 110 with baselines 0 and 90; identify the distortion."
+        }
       },
       {
         "id": "charts-4",
@@ -1283,7 +1375,11 @@
           "zh": "直接标注关键数值可减轻在图例与图形间往返的负担。",
           "en": "Directly label key values to reduce repeated legend lookups."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "为图中最大值添加直接标注，移除不必要图例。",
+          "en": "Directly label the largest value and remove an unnecessary legend."
+        }
       }
     ],
     "quiz": [
@@ -1492,7 +1588,11 @@
           "zh": "先定义期望的变化，再挑选能够反映它的指标。",
           "en": "Define the desired change before selecting the metric that reflects it."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "将提高学习活跃度的目标改写为可观察的每周完成行为。",
+          "en": "Translate a learning engagement goal into observable weekly completion behavior."
+        }
       },
       {
         "id": "metrics-2",
@@ -1504,7 +1604,11 @@
           "zh": "写清测量对象、事件和时间窗口，确保复算一致。",
           "en": "Specify the entity, event and time window for consistent recalculation."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "定义一次课程完成：明确记录对象、事件、时间窗口。",
+          "en": "Define a course completion by entity, event and time window."
+        }
       },
       {
         "id": "metrics-3",
@@ -1516,7 +1620,11 @@
           "zh": "能提前反映进展的信号不能保证最终结果。",
           "en": "An early signal of progress does not guarantee the final outcome."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "挑选首次学习后的次日返回率作为早期信号，列出不能证明的结果。",
+          "en": "Use next-day return as an early signal and list what it cannot establish."
+        }
       },
       {
         "id": "metrics-4",
@@ -1528,7 +1636,11 @@
           "zh": "监测副作用，防止只优化主指标而损害体验。",
           "en": "Monitor side effects so improving a primary metric does not harm experience."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "若上线推荐提高点击率，增加退课率作为护栏。",
+          "en": "If recommendations increase clicks, add course abandonment as a guardrail."
+        }
       }
     ],
     "quiz": [
@@ -1737,7 +1849,11 @@
           "zh": "在看结果之前说明预期影响及其可检验方式。",
           "en": "State the expected effect and a testable prediction before seeing results."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "写出新导航能提高课程发现率的可检验假设。",
+          "en": "Write a testable hypothesis that new navigation improves course discovery."
+        }
       },
       {
         "id": "experiment-2",
@@ -1749,7 +1865,11 @@
           "zh": "保留基线条件，用于区分干预效果和自然变化。",
           "en": "Maintain baseline conditions to separate intervention effects from natural variation."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "保留旧导航作为对照，说明其他条件保持一致。",
+          "en": "Keep old navigation as a control and identify conditions to hold constant."
+        }
       },
       {
         "id": "experiment-3",
@@ -1761,7 +1881,11 @@
           "zh": "随机划分组别可减少系统性分组偏差。",
           "en": "Random assignment reduces systematic differences between groups."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "用随机编号将20个虚构样本分成两组。",
+          "en": "Use randomized IDs to split 20 fictional samples into two groups."
+        }
       },
       {
         "id": "experiment-4",
@@ -1773,7 +1897,11 @@
           "zh": "样本过少时不确定性大，不能把短期波动当成结论。",
           "en": "Small samples have high uncertainty; short-term fluctuations are not firm conclusions."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "比较3/5与30/50的比例，说明相同点和不同的不确定性。",
+          "en": "Compare 3/5 and 30/50, explaining equal rates and differing uncertainty."
+        }
       }
     ],
     "quiz": [
@@ -1982,7 +2110,11 @@
           "zh": "明确交付物与不包含的事项，减少需求误解。",
           "en": "State deliverables and exclusions to reduce misunderstanding."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "列出课程网站本次包含的三项交付和两项不包含的功能。",
+          "en": "List three deliverables and two exclusions for a course site."
+        }
       },
       {
         "id": "plan-2",
@@ -1994,7 +2126,11 @@
           "zh": "按可验证结果拆分工作，而不仅记录忙碌时间。",
           "en": "Split work into verifiable outcomes instead of time spent."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "把完成网站拆成需求、实现、验收三个可检查的里程碑。",
+          "en": "Break website completion into three checkable milestones."
+        }
       },
       {
         "id": "plan-3",
@@ -2006,7 +2142,11 @@
           "zh": "识别需要其他步骤先完成的工作，避免阻塞。",
           "en": "Identify prerequisites to avoid blocked tasks."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "在视觉稿、页面实现和浏览器验收间写出先后依赖。",
+          "en": "Write the dependencies between visual mockups, implementation and browser acceptance."
+        }
       },
       {
         "id": "plan-4",
@@ -2018,7 +2158,11 @@
           "zh": "为不确定工作留有余量，并定期更新估计。",
           "en": "Reserve time for uncertain work and update estimates regularly."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "为8小时的估计增加合理缓冲，注明何时重新评估。",
+          "en": "Add a reasonable buffer to an 8-hour estimate and say when to reassess."
+        }
       }
     ],
     "quiz": [
@@ -2227,7 +2371,11 @@
           "zh": "记录关键观点，而不是逐字抄写所有内容。",
           "en": "Extract key ideas instead of transcribing every word."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "从一段课程说明中抽取三个关键词，并用一句话总结。",
+          "en": "Extract three keywords from the lesson and summarize in one sentence."
+        }
       },
       {
         "id": "notes-2",
@@ -2239,7 +2387,11 @@
           "zh": "把新观点连到已有知识，提高回忆线索。",
           "en": "Relate new ideas to prior knowledge to improve retrieval cues."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "把本节概念关联到你曾用过的学习工具。",
+          "en": "Connect the lesson concept to a learning tool you have used."
+        }
       },
       {
         "id": "notes-3",
@@ -2251,7 +2403,11 @@
           "zh": "合上笔记，用自己的话回忆并检查遗漏。",
           "en": "Close the notes, recall in your own words and check gaps."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "不看本节内容，复述核心概念，再回来核对遗漏。",
+          "en": "Recall the core idea without reading, then check for omissions."
+        }
       },
       {
         "id": "notes-4",
@@ -2263,7 +2419,11 @@
           "zh": "在多个日期安排复习，比一次集中重复更有价值。",
           "en": "Review across multiple days instead of relying on one massed repetition."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "安排今天、两天后和一周后的三次回顾。",
+          "en": "Schedule three reviews: today, in two days and in a week."
+        }
       }
     ],
     "quiz": [
@@ -2472,7 +2632,11 @@
           "zh": "先明确要知道什么，而非提前寻找支持想法的答案。",
           "en": "Define what you need to learn rather than seeking support for a predetermined idea."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "为课程发现困难写出一个不预设答案的研究问题。",
+          "en": "Write a research question about discovering courses without presupposing an answer."
+        }
       },
       {
         "id": "research-2",
@@ -2484,7 +2648,11 @@
           "zh": "避免引导性措辞，请受访者描述实际行为。",
           "en": "Avoid leading phrasing; ask participants about actual behavior."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "把你觉得新导航好用吗改写成描述上次寻找课程经历的问题。",
+          "en": "Replace 'Do you like the new navigation?' with a question about the last course search."
+        }
       },
       {
         "id": "research-3",
@@ -2496,7 +2664,11 @@
           "zh": "把观察按重复主题归类，同时保留原始证据。",
           "en": "Group observations into recurring themes while retaining source evidence."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "给三条虚构观察分别贴标签并保留原句。",
+          "en": "Tag three fictional observations and retain their original wording."
+        }
       },
       {
         "id": "research-4",
@@ -2508,7 +2680,11 @@
           "zh": "记录样本代表性及不确定因素，不夸大结论。",
           "en": "State sample representativeness and uncertainties; do not overclaim."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "假设只访谈三位学员，写出至少两个样本限制。",
+          "en": "Assume only three learner interviews; state at least two sample limitations."
+        }
       }
     ],
     "quiz": [
@@ -2717,7 +2893,11 @@
           "zh": "将需求写为可观察、可判定的条件。",
           "en": "Express a requirement as an observable, decidable condition."
         },
-        "minutes": 6
+        "minutes": 6,
+        "practice": {
+          "zh": "把页面好用改写成可观察的搜索、空状态和清除筛选条件。",
+          "en": "Rewrite 'easy to use' into observable search, empty and clear-filter conditions."
+        }
       },
       {
         "id": "qa-2",
@@ -2729,7 +2909,11 @@
           "zh": "检查空值、极限、重复操作及失败状态。",
           "en": "Check empty values, limits, repeated actions and failure states."
         },
-        "minutes": 8
+        "minutes": 8,
+        "practice": {
+          "zh": "分别测试无结果、4/4、重复完成和无效选择。",
+          "en": "Test no match, 4/4, repeated completion and invalid choices."
+        }
       },
       {
         "id": "qa-3",
@@ -2741,7 +2925,11 @@
           "zh": "从新副本按说明启动，发现隐藏依赖。",
           "en": "Start from a fresh copy following the instructions to expose hidden dependencies."
         },
-        "minutes": 10
+        "minutes": 10,
+        "practice": {
+          "zh": "从一份新解压目录按README启动，不使用旧配置。",
+          "en": "Start from a fresh extracted directory using README, without old configuration."
+        }
       },
       {
         "id": "qa-4",
@@ -2753,7 +2941,11 @@
           "zh": "记录实际执行命令、版本和结果，不能把预期当成实测。",
           "en": "Record real commands, versions and outcomes; expected results are not test evidence."
         },
-        "minutes": 12
+        "minutes": 12,
+        "practice": {
+          "zh": "记录实际执行的测试命令、版本与原始通过数。",
+          "en": "Record the executed command, version and raw pass count."
+        }
       }
     ],
     "quiz": [

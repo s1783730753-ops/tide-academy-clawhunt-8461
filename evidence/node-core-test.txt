@@ -1,18 +1,70 @@
-✔ 12 unique courses, 3 categories, 48 lessons, five valid questions per course (2.40857ms)
-✔ title and descriptions search across languages independently of selected language (1.390572ms)
-✔ filters compose, including bookmark and progress (0.293057ms)
-✔ completion is idempotent, invalid ID rejected, resume first unfinished (0.215662ms)
-✔ grade refuses incomplete, illegal or oversized submissions (0.211183ms)
-✔ score 0–5 and best stays after worse attempt (0.203299ms)
-✔ certificate requires both 4/4 and >=4/5 (0.200755ms)
-✔ summary totals and serialization preserve valid state (0.649962ms)
-✔ normalization removes invalid, duplicate or foreign progress (0.26858ms)
-✔ all course data can be used without network and is exactly input JSON (3.576839ms)
-ℹ tests 10
-ℹ suites 0
-ℹ pass 10
-ℹ fail 0
-ℹ cancelled 0
-ℹ skipped 0
-ℹ todo 0
-ℹ duration_ms 159.372615
+TAP version 13
+# Subtest: 12 unique courses, 3 categories, 48 lessons, five valid questions per course
+ok 1 - 12 unique courses, 3 categories, 48 lessons, five valid questions per course
+  ---
+  duration_ms: 1.0254
+  type: 'test'
+  ...
+# Subtest: title and descriptions search across languages independently of selected language
+ok 2 - title and descriptions search across languages independently of selected language
+  ---
+  duration_ms: 1.2795
+  type: 'test'
+  ...
+# Subtest: filters compose, including bookmark and progress
+ok 3 - filters compose, including bookmark and progress
+  ---
+  duration_ms: 0.1831
+  type: 'test'
+  ...
+# Subtest: completion is idempotent, invalid ID rejected, resume first unfinished
+ok 4 - completion is idempotent, invalid ID rejected, resume first unfinished
+  ---
+  duration_ms: 0.0874
+  type: 'test'
+  ...
+# Subtest: grade refuses incomplete, illegal or oversized submissions
+ok 5 - grade refuses incomplete, illegal or oversized submissions
+  ---
+  duration_ms: 0.0918
+  type: 'test'
+  ...
+# Subtest: score 0–5 and best stays after worse attempt
+ok 6 - score 0–5 and best stays after worse attempt
+  ---
+  duration_ms: 0.1066
+  type: 'test'
+  ...
+# Subtest: certificate requires both 4/4 and >=4/5
+ok 7 - certificate requires both 4/4 and >=4/5
+  ---
+  duration_ms: 0.0894
+  type: 'test'
+  ...
+# Subtest: summary totals and serialization preserve valid state
+ok 8 - summary totals and serialization preserve valid state
+  ---
+  duration_ms: 0.2529
+  type: 'test'
+  ...
+# Subtest: normalization removes invalid, duplicate or foreign progress
+ok 9 - normalization removes invalid, duplicate or foreign progress
+  ---
+  duration_ms: 0.1339
+  type: 'test'
+  ...
+# Subtest: all course data can be used without network and is exactly input JSON
+ok 10 - all course data can be used without network and is exactly input JSON
+  ---
+  duration_ms: 4.1067
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 80.2134

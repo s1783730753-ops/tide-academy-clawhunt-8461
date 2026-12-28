@@ -1,0 +1,16 @@
+PASS initial catalog, 12 courses, 0/48 and desktop evidence
+PASS bilingual search, combined category filter, empty state and reset
+PASS bookmarks and saved mode filter
+PASS high quiz score alone cannot unlock certificate
+PASS mark once and resume first unfinished lesson
+PASS complete lessons unlock and summary reflects 4/48 and 1 certificate
+PASS English switch and persistence across reload
+PASS cancel reset retains data; confirm clears and retains language
+PASS 4/4 with 3/5 remains locked
+PASS retry 4/5 unlocks, retry 0/5 preserves best
+PASS responsive layout and workspace at 1440px
+PASS responsive layout and workspace at 390px
+PASS responsive layout and workspace at 320px
+PASS Keyboard actual Tab and Space activate focused bookmark
+PASS reduced motion and zero browser exceptions / external network
+PASSED 15/15 on Edg/159.0.4402.78
