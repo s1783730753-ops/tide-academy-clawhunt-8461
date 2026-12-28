@@ -1,0 +1,18 @@
+✔ 12 unique courses, 3 categories, 48 lessons, five valid questions per course (2.40857ms)
+✔ title and descriptions search across languages independently of selected language (1.390572ms)
+✔ filters compose, including bookmark and progress (0.293057ms)
+✔ completion is idempotent, invalid ID rejected, resume first unfinished (0.215662ms)
+✔ grade refuses incomplete, illegal or oversized submissions (0.211183ms)
+✔ score 0–5 and best stays after worse attempt (0.203299ms)
+✔ certificate requires both 4/4 and >=4/5 (0.200755ms)
+✔ summary totals and serialization preserve valid state (0.649962ms)
+✔ normalization removes invalid, duplicate or foreign progress (0.26858ms)
+✔ all course data can be used without network and is exactly input JSON (3.576839ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 159.372615
